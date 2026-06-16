@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>TTJ Threads 자동화 도우미 — 개인정보처리방침</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font-family: -apple-system, "Segoe UI", "Apple SD Gothic Neo", Malgun Gothic, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #1c2029; }
+  h1 { font-size: 1.6em; }
+  h2 { font-size: 1.2em; margin-top: 2em; border-bottom: 1px solid #e5e7eb; padding-bottom: 4px; }
+  ul { padding-left: 1.4em; }
+  .updated { color: #6b7280; font-size: 0.9em; margin-bottom: 2em; }
+  a { color: #2563eb; }
+</style>
+</head>
+<body>
+
+<h1>TTJ Threads 자동화 도우미 — 개인정보처리방침</h1>
+<p class="updated">최종 업데이트: 2026-06-17</p>
+
+<p>본 개인정보처리방침은 크롬 확장 프로그램 "TTJ Threads 자동화 도우미"(이하 "확장 프로그램")가 어떤 정보를 처리하는지, 어떻게 사용·저장·공유되는지를 설명합니다.</p>
+
+<h2>1. 수집하는 정보</h2>
+<p>확장 프로그램은 다음 정보를 처리합니다.</p>
+<ul>
+  <li><strong>웹사이트 콘텐츠</strong>: Threads(threads.com / threads.net)에서 사용자가 활성화한 자동화 대상 게시물의 텍스트 및 이미지</li>
+  <li><strong>사용자 설정값</strong>: 상호작용 옵션(팔로우/좋아요/리포스트 활성화 여부), 댓글 모드, 고정 댓글 문구, AI 모델 선택 등 팝업에서 입력한 값</li>
+  <li><strong>AI API 키</strong>: 사용자가 직접 입력한 Gemini API 키 또는 OpenAI API 키</li>
+  <li><strong>마지막 실행 결과</strong>: 자동화 실행 중 수집된 진행 상황/결과 데이터 (<code>lastResult</code>)</li>
+</ul>
+<p>확장 프로그램은 <strong>비밀번호, 결제 정보, 위치 정보, 건강 정보, 이름·이메일 등 개인 식별 정보를 수집하지 않습니다.</strong> Threads 로그인은 사용자의 기존 브라우저 세션을 그대로 이용하며, 로그인 자격 증명(쿠키, 토큰 등)을 별도로 읽거나 저장하지 않습니다.</p>
+
+<h2>2. 정보 사용 목적</h2>
+<ul>
+  <li>수집된 게시물 텍스트는 사용자가 선택한 AI 제공자(Google Gemini API 또는 OpenAI API)로 전송되어 콘텐츠 적합성 검사 및 댓글 생성에 사용됩니다.</li>
+  <li>사용자 설정값은 사용자가 지정한 자동화 동작(팔로우/좋아요/리포스트/댓글 작성/게시물 작성)을 수행하기 위한 용도로만 사용됩니다.</li>
+  <li>위에 명시된 목적 외 다른 용도로 사용되지 않습니다.</li>
+</ul>
+
+<h2>3. 저장 위치 및 보관 기간</h2>
+<ul>
+  <li>모든 설정값과 실행 결과는 사용자의 브라우저 내 <code>chrome.storage.local</code>에만 저장됩니다.</li>
+  <li>확장 프로그램 개발자가 운영하는 별도의 서버는 존재하지 않으며, 수집된 데이터를 개발자의 서버로 전송하지 않습니다.</li>
+  <li>사용자가 확장 프로그램을 삭제하면 저장된 모든 데이터가 함께 삭제됩니다.</li>
+</ul>
+
+<h2>4. 제3자 제공</h2>
+<p>게시물 텍스트와 AI API 키는 사용자가 선택한 AI 제공자(Google Generative Language API 또는 OpenAI API)로 직접 전송됩니다. 이는 사용자가 명시적으로 설정한 경우에만 발생하며, 각 제공자의 자체 개인정보처리방침이 적용됩니다.</p>
+<ul>
+  <li>Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+  <li>OpenAI: <a href="https://openai.com/privacy">https://openai.com/privacy</a></li>
+</ul>
+<p>그 외 어떠한 제3자에게도 데이터를 판매, 임대, 공유하지 않습니다.</p>
+
+<h2>5. 데이터 보안</h2>
+<p>API 키 등 민감한 설정값은 사용자 기기 내 브라우저 저장소에만 보관되며, AI 호출 시 해당 API 제공자에게 전송되는 경우를 제외하고 외부로 전송되지 않습니다.</p>
+
+<h2>6. 사용자 권리 및 통제</h2>
+<ul>
+  <li>확장 프로그램 팝업에서 언제든지 설정값을 수정하거나 초기화할 수 있습니다.</li>
+  <li>확장 프로그램을 삭제하면 <code>chrome.storage.local</code>에 저장된 모든 데이터가 영구적으로 삭제됩니다.</li>
+  <li>자동화 동작(팔로우/좋아요/리포스트/댓글/게시물 작성)은 사용자가 팝업에서 명시적으로 활성화한 항목에 한해 실행됩니다.</li>
+</ul>
+
+<h2>7. 만 18세 미만 사용자</h2>
+<p>이 확장 프로그램은 만 18세 미만 사용자를 대상으로 설계되지 않았으며, 해당 사용자의 정보를 의도적으로 수집하지 않습니다.</p>
+
+<h2>8. 정책 변경</h2>
+<p>본 개인정보처리방침은 변경될 수 있으며, 변경 시 이 페이지에 최신 버전을 게시합니다. "최종 업데이트" 날짜를 통해 변경 여부를 확인할 수 있습니다.</p>
+
+<h2>9. 문의</h2>
+<p>본 개인정보처리방침 또는 확장 프로그램의 데이터 처리 방식에 대해 문의할 사항이 있으면 아래로 연락해 주세요.</p>
+<ul>
+  <li>이메일: lsungwookl@gmail.com</li>
+</ul>
+
+</body>
+</html>

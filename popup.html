@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>TTJ Threads 자동화</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <h1>TTJ Threads 자동화 도우미</h1>
+
+  <div class="status-row">
+    <span id="statusBadge" class="badge idle">대기중</span>
+    <span id="nickName"></span>
+  </div>
+
+  <div class="btn-row">
+    <button id="startBtn">시작</button>
+    <button id="stopBtn">중지</button>
+    <button id="saveBtn">설정 저장</button>
+  </div>
+
+  <details open>
+    <summary>상호작용 설정</summary>
+    <label><input type="checkbox" id="useFollow" /> 팔로우</label>
+    <label><input type="checkbox" id="useLike" /> 좋아요</label>
+    <label><input type="checkbox" id="useRepost" /> 리포스트</label>
+
+    <label>댓글 모드
+      <select id="commentMode">
+        <option value="0">0: 댓글 안 함</option>
+        <option value="1">1: 고정 댓글</option>
+        <option value="2">2: AI 댓글</option>
+      </select>
+    </label>
+    <label>고정 댓글 (commentMode=1)
+      <input type="text" id="FRIEND_COMMENT" />
+    </label>
+  </details>
+
+  <details open>
+    <summary>AI 설정 (확장 프로그램은 API 모드만 지원)</summary>
+    <label>AI_MODE
+      <select id="AI_MODE">
+        <option value="4">4: Gemini API</option>
+        <option value="5">5: GPT API</option>
+      </select>
+    </label>
+    <label>SECOND_AI_MODE
+      <select id="SECOND_AI_MODE">
+        <option value="0">0: 재시도 안 함</option>
+        <option value="4">4: Gemini API</option>
+        <option value="5">5: GPT API</option>
+      </select>
+    </label>
+    <label>GEMINI_API_KEY
+      <input type="password" id="GEMINI_API_KEY" placeholder="AIza..." />
+    </label>
+    <label>GEMINI_MODEL
+      <input type="text" id="GEMINI_MODEL" />
+    </label>
+    <label>OPENAI_API_KEY
+      <input type="password" id="OPENAI_API_KEY" placeholder="sk-..." />
+    </label>
+    <label>GPT_MODEL
+      <input type="text" id="GPT_MODEL" />
+    </label>
+    <label>SPAM_KEYWORDS (쉼표로 구분)
+      <input type="text" id="SPAM_KEYWORDS" placeholder="성인,19금" />
+    </label>
+  </details>
+
+  <details>
+    <summary>게시글 작성 설정</summary>
+    <label><input type="checkbox" id="writePost" /> 상호작용 후 새 글 작성</label>
+    <label><input type="checkbox" id="uploadImage" /> 이미지 업로드</label>
+    <label>본문
+      <textarea id="POST_BODY" rows="3"></textarea>
+    </label>
+    <label>주제 태그
+      <input type="text" id="POST_TOPIC" />
+    </label>
+    <label>이미지 선택
+      <input type="file" id="POST_IMAGE_FILE" accept="image/*" />
+    </label>
+    <span id="imageFileName" class="hint"></span>
+    <label>게시 후 답글 (빈 값이면 건너뜀)
+      <input type="text" id="POST_REPLY" />
+    </label>
+  </details>
+
+  <details>
+    <summary>최근 로그</summary>
+    <pre id="logBox"></pre>
+  </details>
+
+  <details>
+    <summary>마지막 결과 (lastResult)</summary>
+    <pre id="resultBox"></pre>
+  </details>
+
+  <script src="popup.js"></script>
+</body>
+</html>
